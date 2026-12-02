@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T03:37:59.931Z",
+ "at": "2026-12-02T04:28:31.245Z",
  "market": {
   "fear_greed": null,
   "fear_greed_change_7d": null,
@@ -14,8 +14,8 @@
   "btc_dominance": null
  },
  "market_evidence": [
-  "68362f8771187ae6",
-  "7d4c5b882913d887"
+  "8d126ce031ce24cb",
+  "917242ad7977f0cf"
  ],
  "calls": 7
 }
