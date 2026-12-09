@@ -7910,3 +7910,7 @@
 {"strategy":"fear-buyer","at":"2026-12-09T12:06:58.389Z","equity":10000,"open":0}
 {"strategy":"rotation-scout","at":"2026-12-09T12:06:58.389Z","equity":9872.39,"open":0}
 {"strategy":"steady-majors","at":"2026-12-09T12:06:58.389Z","equity":10055.54,"open":2}
+{"strategy":"calm-trend","at":"2026-12-09T12:57:19.560Z","equity":9516.38,"open":3}
+{"strategy":"fear-buyer","at":"2026-12-09T12:57:19.560Z","equity":10000,"open":0}
+{"strategy":"rotation-scout","at":"2026-12-09T12:57:19.560Z","equity":9872.39,"open":0}
+{"strategy":"steady-majors","at":"2026-12-09T12:57:19.560Z","equity":10055.54,"open":2}
